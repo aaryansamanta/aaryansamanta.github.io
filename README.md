@@ -1,0 +1,1 @@
+Academic edition. Upload index.html and portfolio-assets/ to the root of the existing GitHub Pages repository. Preserve existing project directories and back up the old homepage. Visuals are illustrative; external links have not been live-tested.
